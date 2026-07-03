@@ -221,8 +221,4 @@ Full API documentation available at `/api-docs` when the server is running.
 3. Commit your changes: `git commit -m "feat: add your feature"`
 4. Push and open a PR
 
----
 
-## License
-
-MIT
