@@ -1,6 +1,20 @@
-# UniVerse — Integrated Academic Management System
+<div align="center">
+
+# 🎓 UniVerse
+### Integrated Academic Management System
 
 A full-stack platform for universities and colleges to manage students, exams, certificates, clubs, and campus operations — all in one place.
+
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D16.0.0-brightgreen)](https://nodejs.org/)
+[![React](https://img.shields.io/badge/react-18.3.1-blue)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/typescript-latest-blue)](https://www.typescriptlang.org/)
+
+[Features](#features) • [Tech Stack](#tech-stack) • [Getting Started](#getting-started) • [Demo](#demo-accounts)
+
+</div>
+
+---
 
 ---
 
